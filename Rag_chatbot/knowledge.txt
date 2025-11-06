@@ -1,0 +1,5 @@
+Gemini is a multimodal generative AI model developed by Google DeepMind.
+It can process text, images, and other modalities to generate context-aware responses.
+FAISS is a library by Meta AI used for efficient similarity search and clustering of dense vectors.
+Sentence Transformers provide pre-trained models for creating embeddings used in semantic search.
+RAG (Retrieval-Augmented Generation) combines retrieval and generation for better factual accuracy.
